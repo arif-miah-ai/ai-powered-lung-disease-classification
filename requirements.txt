@@ -1,0 +1,6 @@
+# Streamlit Community Cloud frontend — deliberately no TensorFlow.
+streamlit>=1.42,<2
+requests>=2.32,<3
+pandas>=2.2,<4
+Pillow>=11
+python-dotenv>=1,<2

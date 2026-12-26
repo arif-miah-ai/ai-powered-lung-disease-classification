@@ -1,0 +1,4 @@
+model,stage,checkpoint,val_macro_f1,val_accuracy,val_balanced_accuracy,parameters
+DenseNet121,finetune,/content/drive/MyDrive/LungVision_AI/lungvision_v1/stages/DenseNet121/finetune/best.keras,0.9060328551474119,0.9019538188277088,0.9164742714462221,7169220
+EfficientNetB0,finetune,/content/drive/MyDrive/LungVision_AI/lungvision_v1/stages/EfficientNetB0/finetune/best.keras,0.8931867405612992,0.8849023090586146,0.9192898378683786,4214055
+CustomCNN,baseline,/content/drive/MyDrive/LungVision_AI/lungvision_v1/stages/CustomCNN/baseline/best.keras,0.8792370019131855,0.8642984014209592,0.8816056167967796,423268

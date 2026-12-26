@@ -1,0 +1,6 @@
+model,stage,best_epoch,val_macro_f1,seconds,checkpoint
+CustomCNN,baseline,10,0.8792369961738586,1025.0,/content/drive/MyDrive/LungVision_AI/lungvision_v1/stages/CustomCNN/baseline/best.keras
+EfficientNetB0,head,6,0.8497959971427917,612.7,/content/drive/MyDrive/LungVision_AI/lungvision_v1/stages/EfficientNetB0/head/best.keras
+EfficientNetB0,finetune,7,0.8931866884231567,638.8,/content/drive/MyDrive/LungVision_AI/lungvision_v1/stages/EfficientNetB0/finetune/best.keras
+DenseNet121,head,7,0.8726168870925903,903.9,/content/drive/MyDrive/LungVision_AI/lungvision_v1/stages/DenseNet121/head/best.keras
+DenseNet121,finetune,8,0.9060328006744385,933.7,/content/drive/MyDrive/LungVision_AI/lungvision_v1/stages/DenseNet121/finetune/best.keras

@@ -1,0 +1,63 @@
+{
+  "model": "DenseNet121",
+  "stage": "finetune",
+  "test_images": 2813,
+  "accuracy": 0.8993956629932457,
+  "balanced_accuracy": 0.9167227596644874,
+  "macro_f1": 0.9070040035822451,
+  "weighted_f1": 0.8995181548251672,
+  "macro_ovr_roc_auc": 0.9853389248516722,
+  "macro_average_precision": 0.9709333284943473,
+  "majority_baseline_accuracy": 0.46640597227159614,
+  "raw_nll": 0.26386499115948625,
+  "calibrated_nll": 0.2644894180710317,
+  "temperature": 1.0308410717686596,
+  "smoke_run": false,
+  "per_class": [
+    {
+      "class": "COVID-19",
+      "support": 460,
+      "precision": 0.8869565217391304,
+      "sensitivity": 0.8869565217391304,
+      "specificity": 0.9779005524861878,
+      "f1": 0.8869565217391304,
+      "roc_auc": 0.9861231730076314,
+      "average_precision": 0.9578815280758661
+    },
+    {
+      "class": "Lung Opacity",
+      "support": 846,
+      "precision": 0.8571428571428571,
+      "sensitivity": 0.900709219858156,
+      "specificity": 0.9354346720894764,
+      "f1": 0.878386167146974,
+      "roc_auc": 0.9773803214024309,
+      "average_precision": 0.9569973218603676
+    },
+    {
+      "class": "Normal",
+      "support": 1312,
+      "precision": 0.930622009569378,
+      "sensitivity": 0.8894817073170732,
+      "specificity": 0.9420386409060626,
+      "f1": 0.9095869056897895,
+      "roc_auc": 0.9781558229473034,
+      "average_precision": 0.9727433986472892
+    },
+    {
+      "class": "Viral Pneumonia",
+      "support": 195,
+      "precision": 0.919047619047619,
+      "sensitivity": 0.9897435897435898,
+      "specificity": 0.9935064935064936,
+      "f1": 0.9530864197530864,
+      "roc_auc": 0.9996963820493232,
+      "average_precision": 0.9961110653938662
+    }
+  ],
+  "raw_ece": 0.00970095898221067,
+  "calibrated_ece": 0.013846117675056942,
+  "review_threshold": 0.65,
+  "demo_coverage": 0.8922858158549591,
+  "demo_selective_accuracy": 0.9410358565737051
+}

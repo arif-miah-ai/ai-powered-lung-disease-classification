@@ -1,0 +1,40 @@
+{
+  "project": "LungVision AI",
+  "version": "1.0.0",
+  "model": "DenseNet121",
+  "stage": "finetune",
+  "task": "four-class dataset label classification",
+  "class_names": [
+    "COVID-19",
+    "Lung Opacity",
+    "Normal",
+    "Viral Pneumonia"
+  ],
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "input_dtype": "float32",
+  "pixel_range": [
+    0,
+    255
+  ],
+  "color": "RGB",
+  "resize": "tf.image.resize bilinear antialias=True",
+  "architecture_normalization_embedded": true,
+  "output": "raw_softmax_probabilities",
+  "model_compute_policy": "float32",
+  "temperature": 1.0308410717686596,
+  "demo_review_threshold": 0.65,
+  "smoke_run": false,
+  "tensorflow_version": "2.22.0",
+  "keras_version": "3.15.1",
+  "training_dataset": "tawsifurrahman/covid19-radiography-database",
+  "limitations": [
+    "Research-only, not medical diagnosis",
+    "Internal image-group holdout; patient-level independence unverified",
+    "Multi-source bias and distribution shift may affect predictions",
+    "Only four dataset labels; other diseases and invalid inputs are not excluded by confidence"
+  ]
+}

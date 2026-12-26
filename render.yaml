@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: lungvision-ai-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: LUNGVISION_REQUIRE_KEY
+        value: "true"
+      - key: LUNGVISION_API_KEY
+        generateValue: true

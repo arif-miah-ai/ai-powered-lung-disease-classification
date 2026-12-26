@@ -1,0 +1,4 @@
+-r requirements-api-base.txt
+# Match the exact supplied model export. Check wheel availability for your OS/Python.
+tensorflow-cpu==2.22.0
+keras==3.15.1

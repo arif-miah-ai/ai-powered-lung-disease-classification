@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "models": [
+    "CustomCNN",
+    "EfficientNetB0",
+    "DenseNet121"
+  ],
+  "image_size": [
+    224,
+    224
+  ],
+  "batch_size": 32,
+  "head_epochs": 8,
+  "finetune_epochs": 8,
+  "baseline_epochs": 12,
+  "head_lr": 0.0003,
+  "finetune_lr": 1e-05,
+  "finetune_fraction": 0.25,
+  "patience": 4,
+  "class_weights": true,
+  "phash_distance": 4,
+  "smoke_run": false,
+  "tf_version": "2.22.0",
+  "keras_version": "3.15.1",
+  "pipeline_version": 1,
+  "manifest_sha256": "60467645a9e9b11af4c9e2f9dab4ce8619993da45de9ff9efebc471a5c8ff819"
+}
